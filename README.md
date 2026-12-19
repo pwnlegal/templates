@@ -89,8 +89,8 @@ For bespoke drafting, regulatory advice, or retainer arrangements: [rich@pwn.leg
 
 ## Before you use them
 
-These are general templates, published free by Deeptech Legal Limited (trading as pwn.legal) for anyone to adapt. They are not legal advice and are not tailored to your business, your clients or any engagement.
+These are general templates, published free by Deeptech Legal Limited (trading as pwn.legal) for anyone to adapt. They are not legal advice and are not tailored to your business, your clients or any engagement. Each template reflects the law at the date of its release, shown in the [changelog](CHANGELOG.md), and may since have gone out of date.
 
-Reading, downloading, using or contributing to the templates does not make you a client of the firm, and the firm does not take on any responsibility to you by publishing them. Before you rely on a template for real work, check that it suits your circumstances, and take legal advice if you are unsure.
+Reading, downloading, using or contributing to the templates does not make you a client of the firm, and the firm does not take on any responsibility to you by publishing them. You become a client only when you sign the firm’s engagement letter. Before you rely on a template for real work, check that it suits your circumstances, and take legal advice if you are unsure.
 
 The templates are provided as they are, without warranty, as the CC BY 4.0 licence also provides. So far as the law allows, Deeptech Legal Limited accepts no liability for any loss arising from their use. Nothing in this notice excludes or limits any liability that cannot lawfully be excluded or limited.
