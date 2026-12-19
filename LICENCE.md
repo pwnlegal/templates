@@ -6,4 +6,4 @@ You are free to share and adapt the material for any purpose, including commerci
 
 ## Disclaimer
 
-These templates are provided "as is" without warranty. They do not constitute legal advice. The authors accept no liability for loss arising from reliance on these templates. Take independent legal advice before use.
+These templates are provided as they are, without warranty, and are not legal advice. See the full notice in [README.md](README.md#before-you-use-them) and at [pwn.legal/templates](https://pwn.legal/templates#notice).

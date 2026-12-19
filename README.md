@@ -1,8 +1,8 @@
 # UK cyber security legal templates
 
-Open-source engagement documents for UK penetration testers and IASME certification bodies. English law. Ready to use.
+Open-source engagement documents for UK penetration testers and IASME certification bodies, under English law.
 
-Published by [pwn.legal](https://templates.pwn.legal) · Maintained by [Deeptech Legal](https://deeptech.legal)
+Published at [pwn.legal/templates](https://pwn.legal/templates) · Maintained by [Deeptech Legal](https://deeptech.legal)
 
 Draws on concepts from [Cure53/Contracts](https://github.com/cure53/Contracts), [TrustedSec/physical-docs](https://github.com/TrustedSec/physical-docs), [PTES](http://www.pentest-standard.org/), [disclose.io](https://disclose.io), and [Common Paper](https://commonpaper.com).
 
@@ -16,7 +16,7 @@ Draws on concepts from [Cure53/Contracts](https://github.com/cure53/Contracts), 
 | Physical testing authorisation | [`physical-testing-authorisation.md`](templates/pentest/physical-testing-authorisation.md) |
 | DPA                            | [`dpa.md`](templates/pentest/dpa.md)                                                       |
 
-Sign the MSA once and attach SOWs per engagement. Drafted from the tester's perspective. Re-testing isn't included by default. Third-party vulnerability information (third-party vulns found during testing) is excluded from confidentiality by default. Insurance clauses are descriptive not prescriptive; specify your actual cover in the SOW. If you need advice about your insurance position, ask us on [Slack](https://pwnlegal.slack.com) or by email: [rich@pwn.legal](mailto:rich@pwn.legal).
+Sign the MSA once and attach SOWs per engagement. Drafted from the tester's perspective. Re-testing isn't included by default. Third-party vulnerability information (third-party vulns found during testing) is excluded from confidentiality by default. Insurance clauses are descriptive not prescriptive; specify your actual cover in the SOW. If you need advice about your insurance position, email [rich@pwn.legal](mailto:rich@pwn.legal).
 
 ## Non-disclosure agreements (NDAs)
 
@@ -79,7 +79,7 @@ The templates use reasonable defaults. When implementing them for your own pract
 
 These templates are maintained as regulation changes. Watch this repo for release notifications.
 
-Please join us on [Slack](https://pwnlegal.slack.com) to discuss and provide feedback on the templates!
+Report errors and suggest changes by [opening an issue](https://github.com/pwnlegal/templates/issues) or a pull request; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 For bespoke drafting, regulatory advice, or retainer arrangements: [rich@pwn.legal](mailto:rich@pwn.legal)
 
@@ -87,8 +87,10 @@ For bespoke drafting, regulatory advice, or retainer arrangements: [rich@pwn.leg
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Adapt freely with attribution to [pwn.legal](https://pwn.legal).
 
-## Disclaimer
+## Before you use them
 
-Nothing in this repo constitutes legal advice. Please adapt these templates to your circumstances with the benefit of independent legal advice.
+These are general templates, published free by Deeptech Legal Limited (trading as pwn.legal) for anyone to adapt. They are not legal advice and are not tailored to your business, your clients or any engagement.
 
-Enjoy!
+Reading, downloading, using or contributing to the templates does not make you a client of the firm, and the firm does not take on any responsibility to you by publishing them. Before you rely on a template for real work, check that it suits your circumstances, and take legal advice if you are unsure.
+
+The templates are provided as they are, without warranty, as the CC BY 4.0 licence also provides. So far as the law allows, Deeptech Legal Limited accepts no liability for any loss arising from their use. Nothing in this notice excludes or limits any liability that cannot lawfully be excluded or limited.

@@ -4,7 +4,7 @@ These templates improve when practitioners use them and report what works and wh
 
 ## Useful contributions
 
-- **Redlines.** It'd be great to understand how these templates are being used (and adjusted) in the wild. Talk to us on Slack (https://pwnlegal.slack.com/) or open an issue with the file and clause number(s).
+- **Redlines.** It'd be great to understand how these templates are being used (and adjusted) in the wild. Open an issue with the file and clause number(s).
 - **Error reports.** Broken cross-references, incorrect clause numbers, inconsistencies between documents: please open an issue and tell us what's gone awry.
 - **Regulatory updates.** Any legal changes, significant cases or guidance which might impact the approach to contracting. This could include CMA reform, IASME scheme updates, data protection changes, AI regulations, or any other changes impacting the cyber security ecosystem.
 - **Missing scenarios.** If you've encountered a commercial situation the templates don't cover (and it's common enough to warrant a standard clause), please describe it.
@@ -28,4 +28,4 @@ If a PR changes the legal effect of a clause (not just wording), please explain 
 
 ## Disclaimer
 
-These templates do not constitute legal advice. Contributing to this repository does not create a lawyer-client relationship. Take independent legal advice before using or adapting any template.
+These templates are not legal advice. Contributing to this repository does not make you a client of Deeptech Legal Limited. See the notice in [README.md](README.md#before-you-use-them).
